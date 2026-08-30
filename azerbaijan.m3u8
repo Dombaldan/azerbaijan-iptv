@@ -1,0 +1,49 @@
+#EXTM3U
+#EXTINF:-1 group-title="AZERBAIJAN",AzStarTV
+http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",AZTV
+https://str.yodacdn.net/azertv/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",Baku TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",Kanal S
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",Mədəniyyət TV
+https://str.yodacdn.net/medeniyyettele/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",Xəzər Xəbər
+https://www.xezerxeber.az/stream/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",İctimai TV
+https://live.itv.az/itv.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",Xəzər TV HD
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/2199/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",Space TV HD
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/2190/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",ATV Azərbaycan HD
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/16045/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",ATV Cinema AZ
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/2120/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",ARB TV HD
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/2187/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",ARB 24 HD
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/2188/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",ARB Günəş HD
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/2189/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",Dünya TV HD
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/2192/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",CBC TV
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/2196/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",CBC Sport Tv HD
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/2193/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",İdman Azərbaycan TV HD
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/16044/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",Muz TV AZ
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/2191/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",Show Plus TV AZ
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/16067/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",VIP TV AZ
+http://jek5dwct.otttv.pw/iptv/4VXV47HKW9629D/16052/index.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",AZStar TV 2
+http://live.livestreamtv.ca/azstar/azstar/playlist.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",EL Tv
+http://85.132.53.162:1935/live/eltv/playlist.m3u8
+#EXTINF:-1 group-title="AZERBAIJAN",Alvin Channel Mingəçevir
+http://cdn10-alvinchannel.yayin.com.tr/alvinchannel/alvinchannel/chunklist_w240058222.m3u8
